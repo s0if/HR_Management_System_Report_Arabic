@@ -1,0 +1,107 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>تقرير مشروع — HR Management System</title>
+<style>
+  body { font-family: 'Segoe UI', Tahoma, Arial, sans-serif; line-height: 1.9; margin: 40px; color: #1a1a1a; }
+  h1,h2,h3 { margin: 0.6em 0 0.3em; }
+  h1 { font-size: 28px; color: #0f766e; }
+  h2 { font-size: 22px; color: #0e7490; border-right: 4px solid #0e7490; padding-right: 10px; }
+  h3 { font-size: 18px; color: #155e75; }
+  p { margin: 0.4em 0 0.8em; }
+  ul { margin: 0.2em 0 1em 0; }
+  code, pre { background: #f6f8fa; padding: 3px 6px; border-radius: 6px; }
+  .meta { background: #f0fdfa; border: 1px solid #99f6e4; padding: 12px 14px; border-radius: 10px; }
+  .section { margin-bottom: 22px; }
+  .small { color: #475569; font-size: 14px; }
+  a { color: #0ea5e9; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .kbd { background:#f1f5f9;padding:2px 6px;border-radius:6px;border:1px solid #e2e8f0 }
+</style>
+</head>
+<body>
+
+<h1>تقرير مشروع — <span class="small">HR Management System</span></h1>
+
+<div class="meta">
+  <strong>اسم المشروع:</strong> نظام إدارة الموارد البشرية (HR Management System)<br>
+  <strong>الهدف:</strong> بناء تطبيق ويب خفيف ومرن لإدارة بيانات الموظفين، مع التركيز على تطبيق <strong>N-Tier Architecture</strong> و<strong>MVC Pattern</strong> بشكل عملي.<br>
+  <strong>الدور:</strong> سيف الدين كومي — مطوّر واجهة خلفية (Back-End)<br>
+  <strong>المستودع (GitHub):</strong> <a href="https://github.com/s0if/HRManagementSystem.git" target="_blank">github.com/s0if/HRManagementSystem</a>
+</div>
+
+<div class="section">
+  <h2>ملخص تنفيذي</h2>
+  <p>تم تطوير نظام <strong>HR Management System</strong> كجزء من تدريب عملي يهدف إلى تطبيق مبادئ <em>N-Tier Architecture</em> باستخدام <strong>ASP.NET Core 9</strong> و<strong>Entity Framework Core 9</strong>. يوفّر النظام واجهة برمجية (RESTful API) وواجهة مستخدم بسيطة عبر <strong>Tailwind CSS</strong> لإدارة بيانات الموظفين بكفاءة.</p>
+</div>
+
+<div class="section">
+  <h2>المزايا الرئيسية</h2>
+  <ul>
+    <li>إدارة الموظفين (إضافة، تعديل، حذف، عرض).</li>
+    <li>البحث عن موظف بالاسم أو البريد الإلكتروني.</li>
+    <li>تصفية حسب القسم أو حالة التوظيف (نشط، في إجازة، منتهي الخدمة).</li>
+    <li>تصميم واجهة مبنية على <strong>Tailwind CSS</strong> لتجربة استخدام سلسة.</li>
+  </ul>
+</div>
+
+<div class="section">
+  <h2>التقنيات والبنية</h2>
+  <ul>
+    <li><strong>Backend:</strong> ASP.NET Core 9 Web API</li>
+    <li><strong>Frontend:</strong> Tailwind CSS</li>
+    <li><strong>ORM:</strong> Entity Framework Core 9</li>
+    <li><strong>Database:</strong> SQL Server</li>
+    <li><strong>Architecture:</strong> N-Tier (DAL, BLL, Presentation)</li>
+    <li><strong>Mapping:</strong> Mapster</li>
+  </ul>
+  <p>تتوزع المهام عبر الطبقات كما يلي:</p>
+  <ul>
+    <li><strong>Presentation Layer:</strong> واجهات RESTful API وواجهة المستخدم.</li>
+    <li><strong>Business Logic Layer (BLL):</strong> منطق الأعمال والخدمات.</li>
+    <li><strong>Data Access Layer (DAL):</strong> العمليات على قاعدة البيانات باستخدام EF Core.</li>
+  </ul>
+</div>
+
+<div class="section">
+  <h2>التحديات والمشاكل</h2>
+  <ul>
+    <li>في بداية المشروع كان التركيز الأكبر على تطبيق البنية (N-Tier)، لذلك لم يكن الكود دائماً بأفضل صورة من حيث <strong>Clean Code</strong>.</li>
+    <li>بعض الخدمات كان يمكن تنظيمها وفصلها بشكل أفضل لتقليل التكرار.</li>
+    <li>لم يتم تغطية جميع الحالات باختبارات كافية.</li>
+  </ul>
+</div>
+
+<div class="section">
+  <h2>ما تعلمته</h2>
+  <ul>
+    <li>تطبيق عملي واضح لمفهوم <strong>N-Tier Architecture</strong> في مشروع حقيقي.</li>
+    <li>العمل مع <strong>Entity Framework Core</strong> وربط الطبقات المختلفة بشكل فعّال.</li>
+    <li>استخدام <strong>Mapster</strong> لتبسيط التحويل بين الكيانات (Entities) و DTOs.</li>
+    <li>تنظيم الأكواد ضمن طبقات واضحة مع فصل الاهتمامات (Separation of Concerns).</li>
+  </ul>
+</div>
+
+<div class="section">
+  <h2>خطة التحسين</h2>
+  <ul>
+    <li>تحسين جودة الكود (Clean Code) والالتزام بمبادئ <strong>SOLID</strong>.</li>
+    <li>إضافة طبقة اختبارات (Unit & Integration Tests) لضمان جودة النظام.</li>
+    <li>تحسين التوثيق عبر Swagger وإضافة أمثلة أكثر وضوحاً.</li>
+    <li>إمكانية التوسع لاحقاً لإدارة أقسام إضافية مثل الرواتب أو تقييم الأداء.</li>
+  </ul>
+</div>
+
+<div class="section">
+  <h2>روابط</h2>
+  <ul>
+    <li>GitHub: <a href="https://github.com/s0if/HRManagementSystem.git" target="_blank">https://github.com/s0if/HRManagementSystem.git</a></li>
+  </ul>
+</div>
+
+<p class="small">هذا التقرير مُعدّ ليكون وصفاً موجزاً ومفهوماً لمشروع <strong>HR Management System</strong>، يوضح الهدف، التقنيات، المشاكل، والدروس المستفادة.</p>
+
+</body>
+</html>
